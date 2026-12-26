@@ -1,10 +1,10 @@
-# Rahul Pal's - Portfolio
+# Gaurav Kumar's - Portfolio
 
 A modern and responsive personal portfolio website created for Rahul Pal, a BCA student and aspiring frontend developer.
 
 ## 👨‍💻 Portfolio Owner
 
-**Rahul Pal**
+**Gaurav Kumar**
 
 - BCA Student
 - Aspiring Frontend Developer
