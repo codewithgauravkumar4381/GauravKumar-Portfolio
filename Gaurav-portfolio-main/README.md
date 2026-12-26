@@ -38,7 +38,7 @@ The website is responsive and designed to work smoothly across desktop, tablet, 
 ## 📂 Project Structure
 
 ```text
-rahul-portfolio/
+Gaurav-portfolio/
 │
 ├── index.html
 ├── style.css
