@@ -43,6 +43,6 @@ Gaurav-portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
-├── rahul.jpg/
+├── gaurav.jpg/
 │
 └── README.md
